@@ -1,0 +1,427 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.outer_container{
+    width: 100%;
+    border: 1px solid black;
+}
+
+.nav{
+    height: 32px;
+    width: 100%;
+    background-color: #3A5508;
+    display: flex;
+    justify-content: center;
+}
+.nav1{
+    height: 32px;
+    width: 20%;
+    margin-left: 200px;
+}
+.nav1 li{
+    font-size: 12px;
+    color: #ffffff;
+    margin-left: 100px;
+    margin-top: 7px;
+}
+.nav2{
+    height: 32px;
+    width: 70%;
+    margin-left: 60px;
+    
+}
+.nav2 a{
+    text-decoration: none;
+    margin-left: 15px;
+    color: #ffffff;
+    font-size: 12px;
+    
+
+}
+select{
+    height: 25px;
+    width: 130px;
+    border-radius: 5px;
+    margin-left: 60px;
+    margin-top: 2px;
+}
+
+
+
+
+.mid_section{
+    height: 80px;
+    width: 100%;
+    background-color: rgba(4, 91, 20, 0.903);
+    display: flex;
+}
+.logo{
+    height: 80px;
+    width: 280px;
+    margin-left: 150px;
+}
+.pic{
+    height: 80px;
+    width: 125px;
+    padding-top: 9px;
+    margin-left: 600px;
+}
+.search{
+    height: 80px;
+    width: 200px;
+}
+.search input{
+    height: 28px;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 25px;
+    margin-top: 7px;
+}
+.search button{
+    height: 27px;
+    width: 80px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+    margin-left: 25px;
+}
+
+
+.menu_section{
+    height: 30px;
+    width: 100%;
+    background-color:  #3A5508;
+}
+.menu_section div{
+    height: 30px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+.menu_section div a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+
+
+.picture_slide{
+    height: 304px;
+    width: 100%;
+    background-image: url('https://a.travel-assets.com/findyours-php/viewfinder/images/res70/67000/67991-New-Delhi.jpg');
+    background-size: cover
+}
+
+
+.text_box{
+    height: 32px;
+    width: 100%;
+    background-color: #3A5508;
+    padding-top: 9px;
+}
+.text_box p{
+    color: #ffffff;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+
+
+
+.mid_panel{
+    height: 2900px;
+    width: 100%;
+    background-color: rgb(239, 233, 227);
+}
+.inner_box{
+    height: 2900px;
+    width: 75%;
+    margin: auto;
+    display: flex;
+}
+.inner_a{
+    height: 2900px;
+    width: 70%;
+}
+.box_a{
+    height: 290px;
+    width: 700px;
+    margin: auto;
+    display: flex;
+}
+.bx_a{
+    height: 290px;
+    width: 350px;
+}
+.bx_a h4{
+    color: #000000;
+    font-size: 16px;
+    margin-top: 50px;
+}
+.bx_a p{
+    font-size: 13px;
+    color: #555555;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+.bx_b{
+    height:187px ;
+    width: 350px;
+    margin-top: 70px;
+    border-radius: 10px;
+}
+
+
+.enews{
+    height: 57px;
+    width: 700px;
+}
+.enews h3{
+    color: #336600;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-left: 50px;
+}
+
+#p {
+    color: #000000;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 50px;
+    margin-bottom: 10px;
+}
+
+
+.box_b{
+    height: 452px;
+    width: 700px;
+    margin: auto;
+    display: flex;
+}
+.bx_c{
+    height: 451px;
+    width: 310px;
+}
+.bx_d{
+    height: 300px;
+    width: 390px;
+    margin-top: 80px;
+}
+.bx_d p{
+    font-size: 13px;
+    color: #555555;
+    line-height: 1.5;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+
+
+.box_c{
+    height: 452px;
+    width: 700px;
+    margin: auto;
+    display: flex;
+    margin-bottom: 30px;
+}
+.bx_e{
+    height: 450px;
+    width: 320px;
+}
+.bx_f{
+    height: 200px;
+    width: 390px;
+    margin-top: 120px;
+}
+.bx_f p{
+     font-size: 13px;
+    color: #000000;
+    line-height: 1.5;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+
+
+.box_d{
+    height: 452px;
+    width: 700px;
+    margin: auto;
+    display: flex;
+    margin-bottom: 50px;
+}
+.bx_g{
+    height: 450px;
+    width: 320px;
+}
+.bx_h{
+    height: 350px;
+    width: 390px;
+    margin-top: 90px;
+}
+.bx_h p{
+     font-size: 13px;
+    color: #000000;
+    line-height: 1.5;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+
+.text_box1{
+    height: 250px;
+    width: 700px;
+}
+.text_box1 h2{
+    color: #336600;
+    font-size: 18px;
+    margin-top: 20px;
+}
+.rmore{
+    height: 32px;
+    width: 700px;
+    
+    border-bottom: 2.5px dotted rgb(25, 78, 19);
+ }    
+ .rmore p{
+    text-align: right;
+    font-size: 13px;
+    font-weight: bold;
+ }       
+.t_box{
+    height: 175px;
+    width: 680px;
+    margin-left: 20px;;
+}
+.t_box ul li{
+    margin-top: 10px;
+    color: #000000;
+    font-size: 12px;
+    font-weight: bold;
+}
+.pmnrf{
+    height: 75px;
+    width: 700px;
+    margin-top: 50px;
+}
+.pmnrf div{
+    height: 75px;
+    width: 484px;
+    margin: auto;
+}
+
+
+
+.inner_b{
+    width:30% ;
+    height: 2900px;
+}
+.img_1{
+    height: 230px;
+    width: 290px;
+    margin: auto;
+    
+}
+.img_1 div{
+    height:180px;
+    width: 290px;
+
+}
+.img_1 p{
+    font-size: 13px;
+    color: #555555;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.img_2{
+    height: 230px;
+    width: 340px;
+    display: flex;
+}
+#picture{
+    height: 230px;
+    width: 170px;
+}
+#picture p{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #555555;
+}
+#pic_x{
+    height: 180px;
+    width: 145px;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+
+.link{
+    
+    height: 1081px;
+    width: 340px;
+    margin-top: 50px;
+    box-shadow: 2.5px 2.5px 2.5px 2.5px rgb(155, 151, 151);
+}
+.link ul li{
+    margin-top: 12px;
+    margin-left: 20px;
+    border-bottom: 2px dotted black;
+    height: 20px;
+    width: 280px;
+}
+.link ul li a{
+    text-decoration: none;
+    font-size: 13px;
+    color: #333333;
+}
+
+
+ 
+
+
+
+footer{
+    height: 160px;
+    width: 100%;
+    background-color: #3A5508;
+}
+.foot_a{
+    height: 40px;
+    width: 100%;
+   
+}
+.foot_a div{
+    height: 30px;
+    width: 70%;
+    margin: auto;
+    padding-top: 10px;
+}
+.foot_a div a{
+    font-size: 13px;
+    text-decoration: none;
+    color: #ffffff;
+    margin-left: 10px;
+}
+.foot_p{
+    height: 120px;
+    width: 100%;
+    padding-top: 30px;
+}
+.foot_p p{
+    text-align: center;
+    font-size: 13px;
+    color: #ffffff;
+    line-height: 1.5;
+}
